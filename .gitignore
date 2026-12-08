@@ -1,0 +1,18 @@
+# ROS 2
+build/
+install/
+log/
+
+# Robot datasets
+*.bag
+*.db3
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Environment and editor
+.env
+.vscode/
